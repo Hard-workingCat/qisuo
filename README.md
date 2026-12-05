@@ -81,3 +81,5 @@ Skill 支持导入 Markdown、文本、JSON，仅作为文字方法，不执行�
 - 动效：仅保留短暂反馈与加载状态，尊重减少动画的系统偏好。
 
 改版前界面源码副本在忽略的 `outputs/ui-before-unslop/`，不包含数据或密钥。
+
+中文字体通过固定版本的 `@fontsource-variable/noto-sans-sc` npm 依赖提供；克隆仓库后执行 `npm ci` 即可获取，无需额外的大字体文件。

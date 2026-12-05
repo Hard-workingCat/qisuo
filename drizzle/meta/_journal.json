@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796479783746,
+      "tag": "0000_real_lightspeed",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796482055489,
+      "tag": "0001_watery_luminals",
+      "breakpoints": true
+    }
+  ]
+}
